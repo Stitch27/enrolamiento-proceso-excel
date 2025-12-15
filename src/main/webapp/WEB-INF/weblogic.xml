@@ -1,0 +1,10 @@
+<weblogic-web-app xmlns="http://xmlns.oracle.com/weblogic/weblogic-web-app">
+    <container-descriptor>
+        <prefer-application-packages>
+            <package-name>org.apache.poi.*</package-name>
+            <package-name>org.apache.xmlbeans.*</package-name>
+            <package-name>org.apache.commons.io.*</package-name>
+            <package-name>org.openxmlformats.*</package-name>
+        </prefer-application-packages>
+    </container-descriptor>
+</weblogic-web-app>
